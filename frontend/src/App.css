@@ -1,0 +1,73 @@
+.dark-mode {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+
+.dark-mode .card {
+  background-color: #2d2d2d !important;
+  color: #ffffff !important;
+  border-color: #0f3460 !important;
+}
+
+.dark-mode .form-control {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+  font-size: 0.8em !important;
+}
+
+.dark-mode .form-control::placeholder {
+  color: #000000 !important;
+  font-size: 1.2em !important;
+}
+
+
+.dark-mode .btn-primary {
+  background-color: #ffffff !important;
+  border-color: #fcfcfc !important;
+}
+
+.dark-mode .hello {
+  color: #000000 !important;
+}
+.dark-mode .hello:hover {
+  color: #ffffff !important;
+}
+.dark-mode .btn-primary:hover {
+  background-color: #000000 !important;
+  border-color: #000000 !important;
+}
+
+
+.dark-mode h1, 
+.dark-mode h2, 
+.dark-mode h3, 
+.dark-mode h4, 
+.dark-mode h5 {
+  color: #ffffff !important;
+}
+
+.dark-mode .text-success {
+  color: #4cd964 !important;
+}
+
+.dark-mode .text-danger {
+  color: #ff3b30 !important;
+}
+
+.dark-mode .text-warning {
+  color: #ff9500 !important;
+}
+
+.dark-mode .text-primary {
+  color: #5e5ce0 !important;
+}
+
+.dark-mode hr {
+  background-color: #ffffff !important;
+}
+
+
+body, .card, .form-control, .btn {
+  transition: all 0.3s ease !important;
+}
